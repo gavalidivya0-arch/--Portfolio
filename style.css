@@ -1008,50 +1008,54 @@ button:focus-visible {
   transform: rotate(-18deg) scaleX(0.55);
 }
 
-/* --- Project 02: NASA APOD Viewer (Deep Plum Astronomical Visual) --- */
+/* --- Project 02: Pokedex (Burgundy & Ivory Geometric Emblem) --- */
 .project-card:nth-child(2) .project-preview-placeholder {
   background:
-    radial-gradient(circle at 76% 30%, rgba(233, 205, 213, 0.3) 0%, transparent 42%),
-    radial-gradient(circle at 18% 82%, rgba(128, 0, 32, 0.42) 0%, transparent 50%),
-    linear-gradient(145deg, #281B21 0%, #3E1929 52%, #1A1016 100%);
-  color: var(--color-bg);
+    radial-gradient(circle at 75% 30%, rgba(128, 0, 32, 0.14) 0%, transparent 45%),
+    linear-gradient(135deg, #FCF8F5 0%, #F5E3E8 55%, #E9CDD5 100%);
+  color: var(--color-primary);
 }
 
 .project-card:nth-child(2) .project-preview-placeholder::before {
   content: "";
   position: absolute;
-  right: 26px;
-  top: 22px;
-  width: 82px;
-  height: 82px;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 120px;
+  height: 120px;
   border-radius: 50%;
-  background: radial-gradient(circle at 32% 32%, #FCF8F5 0%, #E9CDD5 52%, rgba(128, 0, 32, 0.45) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(128, 0, 32, 0.85) 0%,
+    rgba(128, 0, 32, 0.85) 47%,
+    rgba(40, 27, 33, 0.85) 47%,
+    rgba(40, 27, 33, 0.85) 53%,
+    rgba(252, 248, 245, 0.94) 53%,
+    rgba(252, 248, 245, 0.94) 100%
+  );
+  border: 1.5px solid rgba(40, 27, 33, 0.25);
   box-shadow:
-    0 0 28px rgba(233, 205, 213, 0.42),
-    0 0 0 14px rgba(233, 205, 213, 0.08),
-    0 0 0 30px rgba(233, 205, 213, 0.04);
+    0 14px 28px -10px rgba(128, 0, 32, 0.22),
+    0 0 0 12px rgba(252, 248, 245, 0.32);
 }
 
 .project-card:nth-child(2) .project-preview-placeholder::after {
   content: "";
   position: absolute;
-  top: 28px;
-  left: 38%;
-  width: 3px;
-  height: 3px;
+  right: 68px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
   border-radius: 50%;
-  background: var(--color-bg);
-  box-shadow:
-    42px 58px 0 0 rgba(252, 248, 245, 0.85),
-    -48px 82px 0 1px rgba(233, 205, 213, 0.75),
-    18px 104px 0 0 rgba(252, 248, 245, 0.65),
-    118px 94px 0 1px rgba(233, 205, 213, 0.8),
-    -16px 36px 0 0 rgba(252, 248, 245, 0.5),
-    88px 18px 0 0 rgba(252, 248, 245, 0.7);
+  background-color: var(--color-bg);
+  border: 4px solid rgba(40, 27, 33, 0.85);
+  box-shadow: 0 0 0 3px rgba(252, 248, 245, 0.85);
 }
 
 .project-card:nth-child(2) .preview-label {
-  color: var(--color-blush);
+  color: var(--color-text);
 }
 
 /* --- Project 03: Currency Converter (Burgundy & Blush Financial Visual) --- */
@@ -1197,7 +1201,9 @@ button:focus-visible {
 
 .contact-methods {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 820px;
+  margin-inline: auto;
   gap: 1.25rem;
   padding-top: 2.25rem;
   border-top: 1px solid rgba(128, 0, 32, 0.14);
@@ -1205,6 +1211,7 @@ button:focus-visible {
 }
 
 .contact-item {
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -1242,11 +1249,14 @@ button:focus-visible {
 
 /* Primary Pill Button Styling for Email Link */
 .contact-item:first-child .contact-link {
+  max-width: 100%;
   padding: 0.6rem 1.2rem;
   border-radius: var(--radius-pill);
   background-color: var(--color-primary);
   color: var(--color-bg);
   font-size: 0.9rem;
+  overflow-wrap: anywhere;
+  text-align: center;
   box-shadow: 0 8px 18px -6px rgba(128, 0, 32, 0.32);
 }
 
@@ -1404,7 +1414,11 @@ button:focus-visible {
   }
 
   html {
-    scroll-padding-top: 132px;
+    scroll-padding-top: 148px;
+  }
+
+  body {
+    background-attachment: scroll;
   }
 
   .header-container {
@@ -1487,7 +1501,7 @@ button:focus-visible {
   }
 
   html {
-    scroll-padding-top: 150px;
+    scroll-padding-top: 165px;
   }
 
   .site-header {
@@ -1591,12 +1605,29 @@ button:focus-visible {
     width: 245px;
   }
 
+  .arch-portrait-wrapper::before {
+    inset: -14px;
+  }
+
+  .hero-media {
+    margin-bottom: 1rem;
+  }
+
   .hero-badge {
     left: 50%;
     bottom: -14px;
     transform: translateX(-50%);
     animation: none;
     white-space: nowrap;
+  }
+
+  .contact-item {
+    padding: 1rem;
+  }
+
+  .contact-item:first-child .contact-link {
+    font-size: 0.8125rem;
+    padding: 0.55rem 0.95rem;
   }
 
   .footer-actions {
