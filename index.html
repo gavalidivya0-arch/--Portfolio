@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document Metadata & Character Encoding -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO-Friendly Title & Description -->
+  <title>Divya Gavali | Aspiring Software Engineer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Divya Gavali, a Computer Science Engineering student at NxtWave Institute of Advanced Technologies and aspiring software engineer based in Pune, India.">
+
+  <!-- Editorial & Modern Sans-Serif Typography (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- Accessibility: Skip Link for Keyboard Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =========================================================================
+       1. NAVIGATION BAR
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container header-container">
+      <!-- Personal DG Monogram Logo -->
+      <a href="#home" class="brand-logo" aria-label="Divya Gavali - Back to Home">
+        <span class="monogram-mark" aria-hidden="true">DG</span>
+        <span class="brand-name">Divya Gavali</span>
+      </a>
+
+      <!-- Primary Navigation -->
+      <nav class="navbar" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#skills" class="nav-link">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Header Call-to-Action -->
+      <div class="header-cta">
+        <a href="#contact" class="btn btn-primary btn-sm">Let's Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       MAIN CONTENT
+       ========================================================================= -->
+  <main id="main-content">
+
+    <!-- =======================================================================
+         2. HERO SECTION (Two-Column Editorial Layout)
+         ======================================================================= -->
+    <section id="home" class="section hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+
+        <!-- Left Column: Introduction, Role & Primary Actions -->
+        <div class="hero-content">
+          <p class="hero-greeting section-eyebrow">Welcome to my portfolio</p>
+          <h1 id="hero-heading" class="hero-title">Hi, I'm Divya Gavali.</h1>
+          <p class="hero-subtitle">Aspiring Software Engineer</p>
+          <p class="hero-description">
+            Dedicated to crafting clean, thoughtful, and meaningful digital experiences through technology—combining solid computer science fundamentals with modern web development and a curiosity for intelligent systems.
+          </p>
+
+          <!-- Primary Hero Action Buttons -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <!-- Hero Social Links (Replace # with your actual profile URLs) -->
+          <div class="hero-socials" aria-label="Social Links">
+            <span class="social-label">Find me on</span>
+            <ul class="social-links-list">
+              <li>
+                <a href="#" class="social-link" aria-label="Divya Gavali on GitHub">GitHub</a>
+              </li>
+              <li>
+                <a href="#" class="social-link" aria-label="Divya Gavali on LinkedIn">LinkedIn</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right Column: Arch-Shaped Profile Container & Monogram Fallback -->
+        <div class="hero-media">
+          <div class="arch-portrait-wrapper">
+            <!-- Decorative Elements for Arch Styling & Subtle Glassmorphism -->
+            <div class="arch-backdrop" aria-hidden="true"></div>
+            <div class="arch-outline" aria-hidden="true"></div>
+
+            <!-- Profile Image Frame (Fallback active because no photo is in images/ yet) -->
+            <div class="arch-frame glass-surface">
+              <!--
+                PROFILE PHOTO NOTE:
+                When you add your photograph to the images/ folder (e.g., images/profile.jpg),
+                you can replace or pair the fallback below with:
+                <img src="images/profile.jpg" alt="Portrait of Divya Gavali, Aspiring Software Engineer" class="portrait-image">
+              -->
+              <div class="portrait-fallback" role="img" aria-label="DG monogram placeholder for Divya Gavali's profile portrait">
+                <span class="fallback-monogram">DG</span>
+                <span class="fallback-caption">Divya Gavali</span>
+              </div>
+            </div>
+
+            <!-- Floating Editorial Glass Badge -->
+            <div class="hero-badge glass-card" aria-hidden="true">
+              <span class="badge-label">Based in</span>
+              <span class="badge-value">Pune, India</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         3. ABOUT ME SECTION
+         ======================================================================= -->
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+      <div class="container">
+        <!-- Section Header -->
+        <header class="section-header">
+          <p class="section-eyebrow">01 — Background</p>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+        </header>
+
+        <div class="about-grid">
+          <!-- Narrative Introduction -->
+          <div class="about-narrative">
+            <p class="about-lead">
+              I am a second-year Computer Science Engineering student with a strong passion for software development and creating practical solutions that solve everyday problems.
+            </p>
+            <p class="about-text">
+              My curiosity extends deeply into Artificial Intelligence and Machine Learning, where I enjoy exploring how intelligent software can elevate human experiences. Alongside building a strong foundation in programming and web technologies, I am committed to continuous learning, sharpening my problem-solving mindset, and turning concepts into real-world projects as I work toward becoming a software engineer.
+            </p>
+          </div>
+
+          <!-- Organized Academic & Personal Details Card -->
+          <aside class="about-details glass-card" aria-label="Education and Location Details">
+            <h3 class="details-title">Academic Profile</h3>
+            <dl class="details-list">
+              <div class="detail-item">
+                <dt class="detail-term">Education</dt>
+                <dd class="detail-value">B.Tech in Computer Science Engineering</dd>
+              </div>
+              <div class="detail-item">
+                <dt class="detail-term">Institute</dt>
+                <dd class="detail-value">NxtWave Institute of Advanced Technologies</dd>
+              </div>
+              <div class="detail-item">
+                <dt class="detail-term">Location</dt>
+                <dd class="detail-value">Pune, Maharashtra, India</dd>
+              </div>
+              <div class="detail-item">
+                <dt class="detail-term">Graduation Year</dt>
+                <dd class="detail-value">2029</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. TECHNICAL SKILLS SECTION
+         ======================================================================= -->
+    <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+        <!-- Section Header -->
+        <header class="section-header">
+          <p class="section-eyebrow">02 — Capabilities</p>
+          <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Core languages, frontend technologies, developer tools, and areas I am actively exploring.
+          </p>
+        </header>
+
+        <!-- Categorized Skill Cards Grid -->
+        <div class="skills-grid">
+
+          <!-- Category 1: Programming Languages -->
+          <article class="skill-card glass-card">
+            <header class="skill-card-header">
+              <span class="skill-index" aria-hidden="true">01</span>
+              <h3 class="skill-category-title">Programming Languages</h3>
+            </header>
+            <ul class="skill-list tag-list">
+              <li class="skill-tag tag">Python</li>
+              <li class="skill-tag tag">C++</li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Frontend Development -->
+          <article class="skill-card glass-card">
+            <header class="skill-card-header">
+              <span class="skill-index" aria-hidden="true">02</span>
+              <h3 class="skill-category-title">Frontend Development</h3>
+            </header>
+            <ul class="skill-list tag-list">
+              <li class="skill-tag tag">HTML5</li>
+              <li class="skill-tag tag">CSS3</li>
+              <li class="skill-tag tag">JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Tools -->
+          <article class="skill-card glass-card">
+            <header class="skill-card-header">
+              <span class="skill-index" aria-hidden="true">03</span>
+              <h3 class="skill-category-title">Tools</h3>
+            </header>
+            <ul class="skill-list tag-list">
+              <li class="skill-tag tag">Git</li>
+              <li class="skill-tag tag">GitHub</li>
+              <li class="skill-tag tag">VS Code</li>
+            </ul>
+          </article>
+
+          <!-- Category 4: Currently Exploring -->
+          <article class="skill-card glass-card">
+            <header class="skill-card-header">
+              <span class="skill-index" aria-hidden="true">04</span>
+              <h3 class="skill-category-title">Currently Exploring</h3>
+            </header>
+            <ul class="skill-list tag-list">
+              <li class="skill-tag tag">Artificial Intelligence</li>
+              <li class="skill-tag tag">Machine Learning</li>
+              <li class="skill-tag tag">Data Structures and Algorithms</li>
+              <li class="skill-tag tag">REST APIs</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. FEATURED PROJECTS SECTION
+         ======================================================================= -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+      <div class="container">
+        <!-- Section Header -->
+        <header class="section-header">
+          <p class="section-eyebrow">03 — Selected Work</p>
+          <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Practical applications built to strengthen core engineering skills and deliver clean user experiences.
+          </p>
+        </header>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+
+          <!-- Project 01: GlobeGuide -->
+          <article class="project-card glass-card">
+            <!-- Dedicated Project Preview Area -->
+            <div class="project-preview">
+              <!--
+                PROJECT PREVIEW IMAGE NOTE:
+                Add a screenshot inside images/ (e.g., images/globeguide-preview.png) and place:
+                <img src="images/globeguide-preview.png" alt="GlobeGuide country exploration platform interface preview" class="project-preview-img">
+              -->
+              <div class="project-preview-placeholder" role="img" aria-label="Visual preview placeholder for GlobeGuide">
+                <span class="preview-number">01</span>
+                <span class="preview-label">GlobeGuide Preview</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">Project 01</span>
+              </div>
+              <h3 class="project-title">GlobeGuide</h3>
+              <p class="project-description">
+                A country exploration platform that helps users discover countries, tourist destinations and geographical information.
+              </p>
+
+              <!-- Technology Tags -->
+              <ul class="project-tags tag-list" aria-label="Technologies used in GlobeGuide">
+                <li class="tag">HTML5</li>
+                <li class="tag">CSS3</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">REST APIs</li>
+              </ul>
+
+              <!-- Project Action Links (Replace # with live URLs when ready) -->
+              <div class="project-links">
+                <a href="#" class="btn btn-primary btn-sm" aria-label="View Live Demo of GlobeGuide">Live Demo</a>
+                <a href="#" class="btn btn-secondary btn-sm" aria-label="View GitHub Repository for GlobeGuide">GitHub Repository</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: NASA APOD Viewer -->
+          <article class="project-card glass-card">
+            <!-- Dedicated Project Preview Area -->
+            <div class="project-preview">
+              <!--
+                PROJECT PREVIEW IMAGE NOTE:
+                Add a screenshot inside images/ (e.g., images/nasa-apod-preview.png) and place:
+                <img src="images/nasa-apod-preview.png" alt="NASA APOD Viewer astronomy application interface preview" class="project-preview-img">
+              -->
+              <div class="project-preview-placeholder" role="img" aria-label="Visual preview placeholder for NASA APOD Viewer">
+                <span class="preview-number">02</span>
+                <span class="preview-label">NASA APOD Viewer Preview</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">Project 02</span>
+              </div>
+              <h3 class="project-title">NASA APOD Viewer</h3>
+              <p class="project-description">
+                An astronomy application that allows users to explore NASA's Astronomy Picture of the Day and historical astronomy content.
+              </p>
+
+              <!-- Technology Tags -->
+              <ul class="project-tags tag-list" aria-label="Technologies used in NASA APOD Viewer">
+                <li class="tag">HTML5</li>
+                <li class="tag">CSS3</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">NASA APOD API</li>
+              </ul>
+
+              <!-- Project Action Links (Replace # with live URLs when ready) -->
+              <div class="project-links">
+                <a href="#" class="btn btn-primary btn-sm" aria-label="View Live Demo of NASA APOD Viewer">Live Demo</a>
+                <a href="#" class="btn btn-secondary btn-sm" aria-label="View GitHub Repository for NASA APOD Viewer">GitHub Repository</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: Currency Converter -->
+          <article class="project-card glass-card">
+            <!-- Dedicated Project Preview Area -->
+            <div class="project-preview">
+              <!--
+                PROJECT PREVIEW IMAGE NOTE:
+                Add a screenshot inside images/ (e.g., images/currency-converter-preview.png) and place:
+                <img src="images/currency-converter-preview.png" alt="Currency Converter web application interface preview" class="project-preview-img">
+              -->
+              <div class="project-preview-placeholder" role="img" aria-label="Visual preview placeholder for Currency Converter">
+                <span class="preview-number">03</span>
+                <span class="preview-label">Currency Converter Preview</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">Project 03</span>
+              </div>
+              <h3 class="project-title">Currency Converter</h3>
+              <p class="project-description">
+                A currency conversion application that enables users to convert currencies using exchange rate data.
+              </p>
+
+              <!-- Technology Tags -->
+              <ul class="project-tags tag-list" aria-label="Technologies used in Currency Converter">
+                <li class="tag">HTML5</li>
+                <li class="tag">CSS3</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">REST APIs</li>
+              </ul>
+
+              <!-- Project Action Links (Replace # with live URLs when ready) -->
+              <div class="project-links">
+                <a href="#" class="btn btn-primary btn-sm" aria-label="View Live Demo of Currency Converter">Live Demo</a>
+                <a href="#" class="btn btn-secondary btn-sm" aria-label="View GitHub Repository for Currency Converter">GitHub Repository</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         6. CONTACT SECTION
+         ======================================================================= -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card glass-card">
+          <p class="section-eyebrow">04 — Get In Touch</p>
+          <h2 id="contact-heading" class="section-title">Let's Build Something Meaningful.</h2>
+          <p class="contact-invitation">
+            I am always open to connecting with fellow developers, mentors, and recruiters to collaborate on software projects, discuss new ideas, or explore internship opportunities.
+          </p>
+
+          <!-- Direct Contact & Social Channels (Replace # with your actual links) -->
+          <div class="contact-methods">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a href="#" class="contact-link" aria-label="Email Divya Gavali">Send an Email</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <a href="#" class="contact-link" aria-label="Divya Gavali on GitHub">GitHub Profile</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">LinkedIn</span>
+              <a href="#" class="contact-link" aria-label="Divya Gavali on LinkedIn">LinkedIn Profile</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <p class="contact-location">Pune, India</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       7. FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <!-- Personal DG Branding & Copyright -->
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo" aria-label="Divya Gavali - Back to Top">
+          <span class="monogram-mark" aria-hidden="true">DG</span>
+          <span class="brand-name">Divya Gavali</span>
+        </a>
+        <p class="footer-copyright">&copy; 2026 Divya Gavali. All rights reserved.</p>
+      </div>
+
+      <!-- Footer Social Links & Back to Top Action -->
+      <div class="footer-actions">
+        <ul class="footer-socials" aria-label="Footer Social Links">
+          <li>
+            <a href="#" class="social-link" aria-label="Divya Gavali on GitHub">GitHub</a>
+          </li>
+          <li>
+            <a href="#" class="social-link" aria-label="Divya Gavali on LinkedIn">LinkedIn</a>
+          </li>
+        </ul>
+        <a href="#top" class="btn btn-secondary btn-sm back-to-top">Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
